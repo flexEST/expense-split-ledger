@@ -1,0 +1,8 @@
+{
+  "participants": ["ada", "bo", "cy"],
+  "expenses": [
+    {"id":"groceries","payer":"ada","cents":2401,"weights":{"ada":1,"bo":1,"cy":1}},
+    {"id":"parking","payer":"cy","cents":501,"weights":{"ada":1,"cy":2}},
+    {"id":"tickets","payer":"bo","cents":1000,"weights":{"bo":1,"cy":1}}
+  ]
+}
